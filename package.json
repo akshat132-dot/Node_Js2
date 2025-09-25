@@ -1,0 +1,22 @@
+{
+  "name": "playing-card-api",
+  "version": "1.0.0",
+  "description": "REST API for a playing card collection using Express.js",
+  "main": "src/server.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node scripts/smoke.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
